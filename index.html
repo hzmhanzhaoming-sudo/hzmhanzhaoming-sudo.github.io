@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zhaoming Han · HIT Shenzhen</title>
+  <meta name="description" content="Zhaoming Han, PhD student at Harbin Institute of Technology, Shenzhen. Research on computational pathology and the reliability of vision-language models.">
+  <link rel="canonical" href="https://hzmhanzhaoming-sudo.github.io/">
+  <meta property="og:title" content="Zhaoming Han · HIT Shenzhen">
+  <meta property="og:description" content="Computational pathology and multimodal AI">
+  <meta property="og:image" content="https://hzmhanzhaoming-sudo.github.io/assets/tram.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="page.js" defer></script>
+</head>
+<body id="about">
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.24.69-3.92-1.38-3.92-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.28 3.4.98.11-.76.41-1.28.74-1.58-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.31 1.2-3.13-.12-.29-.52-1.48.11-3.09 0 0 .98-.31 3.2 1.2a11.2 11.2 0 0 1 5.83 0c2.22-1.51 3.19-1.2 3.19-1.2.64 1.61.24 2.8.12 3.09a4.5 4.5 0 0 1 1.2 3.13c0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.06.79 2.14v3.23c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8.5" ry="3.2"/><path d="M3.5 5v14c0 4.3 17 4.3 17 0V5M3.5 12c0 4.3 17 4.3 17 0"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2.6-10-1.6v14c4-1 8-.4 10 1.6 2-2 6-2.6 10-1.6v-14C18 3.4 14 4 12 6v14"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5Zm4 2v6q7 5 14 0v-6M22 10v6"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a href="#about" aria-label="Zhaoming Han"><img class="mark" src="mark.svg" alt="ZH" width="49" height="42"></a>
+    <nav aria-label="Main">
+      <a href="#about" aria-current="location"><span>About</span><span lang="zh">简介</span></a>
+      <a href="#research"><span>Research</span><span lang="zh">研究</span></a>
+      <a href="#education"><span>Education</span><span lang="zh">教育</span></a>
+      <button id="language" type="button" hidden><svg aria-hidden="true"><use href="#globe"/></svg><span lang="zh" class="to-zh">中文</span><span class="to-en">EN</span></button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div class="bio">
+        <h1>Zhaoming Han</h1>
+        <p>I’m a PhD student at <a href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a>.</p>
+        <p lang="zh">我在<a href="https://www.hitsz.edu.cn/">哈尔滨工业大学（深圳）</a>攻读博士学位。</p>
+        <p>My research focuses on <strong>computational pathology</strong> and <strong>multimodal AI</strong>. I study when vision-language models rely on the slide in front of them and when a misleading hint changes their answer.</p>
+        <p lang="zh">我的研究方向是<strong>计算病理学</strong>与<strong>多模态人工智能</strong>。我关注视觉语言模型判断病理切片时，哪些回答有图像证据支撑，哪些又会被错误的文字提示左右。</p>
+        <div class="social">
+          <a href="https://github.com/hzmhanzhaoming-sudo"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://huggingface.co/hanzhaoming"><span class="face" aria-hidden="true">🤗</span>Hugging Face</a>
+        </div>
+      </div>
+      <img class="tram" width="1536" height="1024" fetchpriority="high" src="assets/tram.webp" alt="Watercolor of a red double-decker tram in Hong Kong" data-zh="香港红色双层电车水彩插画">
+    </div>
+    <section id="research">
+      <h2><span>Selected Research</span><span lang="zh">研究项目</span></h2>
+      <article>
+        <img class="slide" src="assets/pathology.webp" width="840" height="560" alt="Illustration of a pathology slide, a magnified tissue sample and a neural network" data-zh="病理切片、放大的组织和神经网络示意图">
+        <div class="summary">
+          <div class="meta"><span>Benchmark</span><span lang="zh">评测基准</span><i></i>2026</div>
+          <h3><a href="https://github.com/hzmhanzhaoming-sudo/PathologyHallucinationBench">Pathology<wbr>Hallucination<wbr>Bench</a></h3>
+          <p>Can a model get the right answer without looking at the image? This benchmark tests 16 models on 1,200 pathology questions, separating the effects of missing visual evidence from those of misleading text.</p>
+          <p lang="zh">模型不看图也能答对吗？这个基准用 1,200 道病理问答题测试了 16 个模型，分别考察图像证据缺失和文字误导如何影响回答。</p>
+          <div class="resources">
+            <a href="https://github.com/hzmhanzhaoming-sudo/PathologyHallucinationBench"><svg aria-hidden="true"><use href="#github"/></svg><span>Code</span><span lang="zh">代码</span></a>
+            <a href="https://huggingface.co/datasets/hanzhaoming/triplet-benchmark"><svg aria-hidden="true"><use href="#db"/></svg><span>Dataset</span><span lang="zh">数据集</span></a>
+            <a href="https://github.com/hzmhanzhaoming-sudo/PathologyHallucinationBench#main-findings"><svg aria-hidden="true"><use href="#book"/></svg><span>Results</span><span lang="zh">实验结果</span></a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section id="education">
+      <h2><span>Education</span><span lang="zh">教育经历</span></h2>
+      <div class="education">
+        <svg aria-hidden="true"><use href="#cap"/></svg>
+        <div><h3><a href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a></h3>
+        <h3 lang="zh"><a href="https://www.hitsz.edu.cn/">哈尔滨工业大学（深圳）</a></h3>
+        <p>PhD student</p><p lang="zh">博士研究生</p></div>
+        <span class="location"><span>Shenzhen, China</span><span lang="zh">中国 · 深圳</span></span>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><small>© 2026 Zhaoming Han</small><a href="#about"><span>Back to top</span><span lang="zh">回到顶部</span></a></footer>
+</body>
+</html>
