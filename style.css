@@ -13,7 +13,7 @@ a:hover,button:hover{color:var(--red)}
 svg{width:1.22em;height:1.22em;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
 .sprite{position:absolute;width:0;height:0}
 img{display:block;max-width:100%;height:auto}
-header,footer,nav,.social,.resources,.meta,.education,h2,nav button,.social a,.resources a{display:flex;align-items:center}
+header,footer,nav,.social,.resources,.meta,.honor,h2,nav button,.social a,.resources a{display:flex;align-items:center}
 header,footer{justify-content:space-between}
 header{height:92px;border-bottom:1px solid var(--rule)}
 .mark{width:46px}
@@ -50,10 +50,18 @@ h3{font-weight:650;line-height:1.27;letter-spacing:-.033em;font-size:clamp(1.4re
 .summary p{font-size:1.07rem;max-width:43rem}
 .resources{gap:1.65rem;margin-top:1.02rem;font-size:.97rem;color:var(--red);font-weight:600}
 #education{margin-top:5rem}
-.education{gap:1.55rem}
-.education>svg{height:2.7rem;width:2.7rem;color:var(--red);stroke-width:1.4}
-.education h3{font-size:1.26rem;margin:0 0 .28rem;letter-spacing:-.018em}
-.location{margin-left:auto;color:var(--muted);font-size:.96rem}
+.timeline{list-style:none;margin:0;padding:0 0 0 .4rem}
+.timeline li{position:relative;padding:0 0 2.2rem 2rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:not(:last-child):before{content:"";position:absolute;top:.75rem;left:0;height:100%;width:1px;background:#dfcdd2}
+.timeline li:after{content:"";position:absolute;left:-.32rem;top:.5rem;width:.56rem;height:.56rem;border-radius:50%;background:white;border:1.5px solid var(--red);box-shadow:0 0 0 4px white}
+.timeline li:first-child:after{background:var(--red)}
+.timeline h3{font-size:1.28rem;margin:0 0 .34rem;letter-spacing:-.018em}
+.dates{float:right;margin-left:1rem;color:var(--muted);font-size:.96rem;font-variant-numeric:tabular-nums}
+.honor{font-size:.94rem;line-height:1.55;color:var(--red);gap:.38rem;margin-top:.44rem;align-items:flex-start}
+.honor svg{margin-top:.14em}
+:root[lang=zh] h1{font-size:clamp(2.5rem,4vw,3.65rem);font-weight:650;letter-spacing:.02em;margin-bottom:1.5rem}
+h1 small{display:inline-block;font-size:.48em;font-weight:450;letter-spacing:-.025em;color:var(--muted)}
 footer{margin-top:5rem!important;padding:1.7rem 0 2.45rem;font-size:.9rem;color:var(--muted);border-top:1px solid var(--rule)}
 small{font:inherit}
 :root[lang=zh] h2{font-weight:650;font-size:2rem;letter-spacing:.01em}
@@ -85,10 +93,11 @@ small{font:inherit}
   .resources{flex-wrap:wrap;row-gap:.2rem}
   .social{margin-top:1.25rem}
   #education,footer.wrap{margin-top:3.6rem!important}
-  .education{gap:1rem;align-items:start}
-  .education>svg{width:2rem;height:2rem}
-  .location{display:none}
-  .education h3{font-size:1.125rem}
+  .timeline h3{font-size:1.125rem}
+  .dates{float:none;margin:0 0 .42rem;font-size:.88rem}
+  .timeline li{padding-left:1.35rem}
+  .timeline p,.honor{font-size:1rem}
+  :root[lang=zh] h1{font-size:clamp(2rem,10vw,3rem)}
 }
 @media(max-width:480px){
   .mark{width:33px}

@@ -22,7 +22,7 @@
     <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8.5" ry="3.2"/><path d="M3.5 5v14c0 4.3 17 4.3 17 0V5M3.5 12c0 4.3 17 4.3 17 0"/></symbol>
     <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2.6-10-1.6v14c4-1 8-.4 10 1.6 2-2 6-2.6 10-1.6v-14C18 3.4 14 4 12 6v14"/></symbol>
     <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></symbol>
-    <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5Zm4 2v6q7 5 14 0v-6M22 10v6"/></symbol>
+    <symbol id="medal" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8 13 6 22l6-3 6 3-2-9"/></symbol>
   </svg>
   <header class="wrap">
     <a href="#about" aria-label="Zhaoming Han"><img class="mark" src="mark.svg" alt="ZH" width="49" height="42"></a>
@@ -36,9 +36,9 @@
   <main class="wrap">
     <div class="intro">
       <div class="bio">
-        <h1>Zhaoming Han</h1>
-        <p>I’m a PhD student at <a href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a>.</p>
-        <p lang="zh">我在<a href="https://www.hitsz.edu.cn/">哈尔滨工业大学（深圳）</a>攻读博士学位。</p>
+        <h1><span>Zhaoming Han</span><span lang="zh">韩肇明 <small lang="en">Zhaoming Han</small></span></h1>
+        <p>I’m a PhD student in Computer Science and Technology at <a href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a>.</p>
+        <p lang="zh">我在<a href="https://www.hitsz.edu.cn/">哈尔滨工业大学（深圳）</a>攻读计算机科学与技术博士学位。</p>
         <p>My research focuses on <strong>computational pathology</strong> and <strong>multimodal AI</strong>. I study when vision-language models rely on the slide in front of them and when a misleading hint changes their answer.</p>
         <p lang="zh">我的研究方向是<strong>计算病理学</strong>与<strong>多模态人工智能</strong>。我关注视觉语言模型判断病理切片时，哪些回答有图像证据支撑，哪些又会被错误的文字提示左右。</p>
         <div class="social">
@@ -67,13 +67,31 @@
     </section>
     <section id="education">
       <h2><span>Education</span><span lang="zh">教育经历</span></h2>
-      <div class="education">
-        <svg aria-hidden="true"><use href="#cap"/></svg>
-        <div><h3><a href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a></h3>
-        <h3 lang="zh"><a href="https://www.hitsz.edu.cn/">哈尔滨工业大学（深圳）</a></h3>
-        <p>PhD student</p><p lang="zh">博士研究生</p></div>
-        <span class="location"><span>Shenzhen, China</span><span lang="zh">中国 · 深圳</span></span>
-      </div>
+      <ol class="timeline">
+        <li>
+          <div class="dates"><span>Sep 2026 – Present</span><span lang="zh">2026 年 9 月至今</span></div>
+          <h3><a href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a></h3>
+          <h3 lang="zh"><a href="https://www.hitsz.edu.cn/">哈尔滨工业大学（深圳）</a></h3>
+          <p>PhD in Computer Science and Technology (in progress)</p>
+          <p lang="zh">计算机科学与技术学院 · 计算机科学与技术 · 博士在读</p>
+        </li>
+        <li>
+          <div class="dates"><span>Sep 2023 – Jun 2026</span><span lang="zh">2023 年 9 月 – 2026 年 6 月</span></div>
+          <h3><a href="https://english.bit.edu.cn/">Beijing Institute of Technology</a></h3>
+          <h3 lang="zh"><a href="https://www.bit.edu.cn/">北京理工大学</a></h3>
+          <p>Master’s degree in Cyberspace Security</p>
+          <p lang="zh">网络空间安全学院 · 网络空间安全 · 硕士</p>
+          <div class="honor"><svg aria-hidden="true"><use href="#medal"/></svg><span>Academic Scholarship, Highest Distinction (2024)</span><span lang="zh">学业奖学金（特等），2024 年 10 月</span></div>
+        </li>
+        <li>
+          <div class="dates"><span>Sep 2019 – Jun 2023</span><span lang="zh">2019 年 9 月 – 2023 年 6 月</span></div>
+          <h3><a href="https://en.dlut.edu.cn/">Dalian University of Technology</a></h3>
+          <h3 lang="zh"><a href="https://www.dlut.edu.cn/">大连理工大学</a></h3>
+          <p>Bachelor’s degree in Network Engineering</p>
+          <p lang="zh">软件学院 · 网络工程 · 本科</p>
+          <div class="honor"><svg aria-hidden="true"><use href="#medal"/></svg><span>National Scholarship and Outstanding Student Award (2022)</span><span lang="zh">国家奖学金、校优秀三好学生，2022 年 10 月</span></div>
+        </li>
+      </ol>
     </section>
   </main>
   <footer class="wrap"><small>© 2026 Zhaoming Han</small><a href="#about"><span>Back to top</span><span lang="zh">回到顶部</span></a></footer>

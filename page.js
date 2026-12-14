@@ -2,7 +2,7 @@ const language = document.getElementById('language');
 function showLanguage(code) {
   const zh = code === 'zh';
   document.documentElement.lang = zh ? 'zh' : 'en';
-  document.title = zh ? 'Zhaoming Han · 哈尔滨工业大学（深圳）' : 'Zhaoming Han · HIT Shenzhen';
+  document.title = zh ? '韩肇明 · 哈尔滨工业大学（深圳）' : 'Zhaoming Han · HIT Shenzhen';
   language.setAttribute('aria-label', zh ? 'Switch to English' : '切换至中文');
   document.querySelector('nav').setAttribute('aria-label',zh ? '主导航' : 'Main');
   document.querySelectorAll('img[data-zh]').forEach(img => {
